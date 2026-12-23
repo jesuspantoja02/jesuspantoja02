@@ -5,7 +5,7 @@ Systems Engineering Student · Full Stack Developer · Data Analyst
 </h3>
 
 <p align="center">
-  <a href="mailto:jesuspantojabarrial.02@gmail.com">
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=jesuspantojabarrial.02@gmail.com" target="_blank">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
   </a>
   <a href="https://github.com/jesuspantoja02">
@@ -38,7 +38,7 @@ I'm interested in software architecture, REST APIs, databases, cloud computing, 
 
 🎓 Studying Systems Engineering at UTP while building real projects and growing as a software professional.
 
-📫 Reach me at: **[jesuspantojabarrial.02@gmail.com](mailto:jesuspantojabarrial.02@gmail.com)**
+📫 Reach me at: **[jesuspantojabarrial.02@gmail.com](https://mail.google.com/mail/?view=cm&fs=1&to=jesuspantojabarrial.02@gmail.com)**
 
 ---
 
@@ -235,7 +235,7 @@ When I'm not coding, I enjoy:
 ## 📫 Contact
 
 <p>
-  <a href="mailto:jesuspantojabarrial.02@gmail.com">
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=jesuspantojabarrial.02@gmail.com" target="_blank">
     <img src="https://img.shields.io/badge/Email-jesuspantojabarrial.02@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
   </a>
   <a href="https://www.linkedin.com/in/jesuspantoja02">
