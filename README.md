@@ -32,8 +32,8 @@ I'm interested in software architecture, REST APIs, databases, cloud computing, 
 * Backend APIs with **Node.js, Express and TypeScript**
 * Mobile with **Flutter, Dart and Firebase**
 * Data analysis with **Python, SQL and Power BI**
-* **Cloud** platforms (**AWS, Vercel, Render, Neon, Cloudflare**)
-* **DevOps**: CI/CD, GitHub Actions and modern delivery workflows
+* **Cloud & DevOps**: AWS, Azure, Docker, Kubernetes, CI/CD and GitHub Actions
+* Cloud deployment (**Vercel, Render, Neon, Cloudflare**)
 * Scrum and continuous improvement
 
 🎓 Studying Systems Engineering at UTP while building real projects and growing as a software professional.
@@ -114,13 +114,16 @@ I'm interested in software architecture, REST APIs, databases, cloud computing, 
 ### ☁️ Cloud & DevOps
 
 <p>
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS"/>
+  <img src="https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Azure"/>
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
+  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" alt="Kubernetes"/>
+  <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions"/>
   <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel"/>
   <img src="https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black" alt="Render"/>
   <img src="https://img.shields.io/badge/Neon-00E699?style=for-the-badge&logo=neon&logoColor=black" alt="Neon"/>
   <img src="https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Cloudflare"/>
-  <img src="https://img.shields.io/badge/AWS%20S3-232F3E?style=for-the-badge&logo=amazons3&logoColor=white" alt="AWS S3"/>
   <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" alt="Firebase"/>
-  <img src="https://img.shields.io/badge/GitHub%20Pages-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Pages"/>
 </p>
 
 ### 🔧 Tools & Methods
@@ -166,14 +169,15 @@ Data & Analytics
   ├── Python + SQL
   └── Data-driven decision making
 
-DevOps & Cloud
+Cloud & DevOps
   │
-  ├── AWS (S3 and core services)
-  ├── Vercel / Render / Neon / Cloudflare
-  ├── CI/CD pipelines
   ├── GitHub Actions
-  ├── Automation & deployment
-  └── Cloud architecture fundamentals
+  ├── CI/CD
+  ├── AWS
+  ├── Azure
+  ├── Docker
+  ├── Kubernetes
+  └── Vercel / Render / Neon / Cloudflare
 ```
 
 ---
