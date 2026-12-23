@@ -166,19 +166,14 @@ Data & Analytics
   ├── Python + SQL
   └── Data-driven decision making
 
-Cloud
+DevOps & Cloud
   │
   ├── AWS (S3 and core services)
-  ├── Vercel / Render / Neon
-  ├── Cloudflare Pages
-  └── Cloud architecture fundamentals
-
-DevOps
-  │
+  ├── Vercel / Render / Neon / Cloudflare
   ├── CI/CD pipelines
   ├── GitHub Actions
   ├── Automation & deployment
-  └── Monitoring & delivery practices
+  └── Cloud architecture fundamentals
 ```
 
 ---
