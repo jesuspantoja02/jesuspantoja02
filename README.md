@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Jesús Pantoja</h1>
 
 <h3 align="center">
-Data Analyst · Full Stack Developer · SAP & Supply Chain
+Systems Engineering Student · Full Stack Developer · Data Analyst
 </h3>
 
 <p align="center">
@@ -20,13 +20,11 @@ Data Analyst · Full Stack Developer · SAP & Supply Chain
 
 ## 👨‍💻 About Me
 
-I'm a **Full Stack Developer** and **Data Analyst** based in Lima, Perú, currently studying **Ingeniería de Sistemas e Informática** at Universidad Tecnológica del Perú (UTP) — VI ciclo.
+I'm a student of **Ingeniería de Sistemas e Informática** at Universidad Tecnológica del Perú (UTP) — VI ciclo — based in Lima, Perú. I focus on building software as a systems engineer: designing, developing and deploying solutions end to end.
 
-I build end-to-end web and mobile applications with **React, Next.js, Vue, Angular, Node.js/Express, TypeScript and Flutter**, and I turn operational data into decisions with **Power BI, Python and SQL**.
+I build web and mobile applications with **React, Next.js, Vue, Angular, Node.js/Express, TypeScript and Flutter**, and I work with data using **Power BI, Python and SQL**.
 
-In industry I've applied this mix in supply chain roles (Triton Trading, Alicorp, Dupree): digitalizing warehouse flows with **AppSheet**, managing inventory in **SAP S/4HANA (MM / EWM / PP)**, and shipping dashboards that teams actually use day to day.
-
-I'm interested in clean full-stack architecture, data-driven operations, REST APIs, cloud deployment, and shipping products that reduce manual work and improve traceability.
+I'm interested in software architecture, REST APIs, databases, cloud computing, DevOps practices, and delivering reliable products with clean, maintainable code.
 
 ### 🔭 Currently focusing on
 
@@ -34,12 +32,11 @@ I'm interested in clean full-stack architecture, data-driven operations, REST AP
 * Backend APIs with **Node.js, Express and TypeScript**
 * Mobile with **Flutter, Dart and Firebase**
 * Data analysis with **Python, SQL and Power BI**
-* ERP / WMS with **SAP S/4HANA**
-* Cloud deployment (**Vercel, Render, Neon, Cloudflare, AWS S3**)
-* CI/CD and modern GitHub workflows
-* Scrum and continuous delivery
+* **Cloud** platforms (**AWS, Vercel, Render, Neon, Cloudflare**)
+* **DevOps**: CI/CD, GitHub Actions and modern delivery workflows
+* Scrum and continuous improvement
 
-🎓 Studying Software Engineering at UTP while building real products and shipping measurable impact at work.
+🎓 Studying Systems Engineering at UTP while building real projects and growing as a software professional.
 
 📫 Reach me at: **[jesuspantojabarrial.02@gmail.com](mailto:jesuspantojabarrial.02@gmail.com)**
 
@@ -163,19 +160,25 @@ Full Stack
   ├── REST APIs & clean architecture
   └── Flutter + Firebase
 
-Data & Ops
+Data & Analytics
   │
   ├── Power BI dashboards & KPIs
-  ├── Python + SQL analytics
-  ├── SAP S/4HANA (MM / EWM / PP)
-  └── Process automation (AppSheet)
+  ├── Python + SQL
+  └── Data-driven decision making
 
-Cloud & Delivery
+Cloud
   │
+  ├── AWS (S3 and core services)
   ├── Vercel / Render / Neon
-  ├── Cloudflare Pages + AWS S3
-  ├── CI/CD with GitHub
-  └── Scrum delivery
+  ├── Cloudflare Pages
+  └── Cloud architecture fundamentals
+
+DevOps
+  │
+  ├── CI/CD pipelines
+  ├── GitHub Actions
+  ├── Automation & deployment
+  └── Monitoring & delivery practices
 ```
 
 ---
@@ -184,12 +187,12 @@ Cloud & Delivery
 
 * Full-stack web and mobile products
 * REST APIs and business logic
-* Dashboards and operational KPIs
-* Digitalizing warehouse / supply chain workflows
+* Software architecture and systems design
+* Dashboards and data analytics
 * Database design (SQL & NoSQL)
-* Cloud deployment and CI/CD
+* Cloud and DevOps (CI/CD, automation)
 * Clean, maintainable code
-* Scrum delivery and continuous improvement (Kaizen)
+* Scrum delivery and continuous improvement
 
 ---
 
@@ -200,7 +203,7 @@ I'm interested in contributing to projects related to:
 * Full-stack web and mobile apps
 * Data analytics and visualization
 * Developer tools and APIs
-* Automation for operations / supply chain
+* Cloud / DevOps tooling
 * Learning-in-public side projects
 
 ---
